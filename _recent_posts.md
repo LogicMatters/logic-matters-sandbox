@@ -1,1 +1,1 @@
-Recent posts: [Writing from K3](blog/writing-from-k3.qmd) (22 November 2026), [New book on predicativism](blog/predicativism.qmd) (24 November 2026), [Chiaroscuro Quartet again](blog/chiaroscuro59.qmd) (29 November 2026)
+Recent posts: [New book on predicativism](blog/predicativism.qmd) (24 November 2026), [Chiaroscuro Quartet again](blog/chiaroscuro59.qmd) (29 November 2026), [Blog now available on Substack](blog/substack.qmd) (30 November 2026)

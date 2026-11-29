@@ -1,0 +1,11 @@
+---
+title: "Blog now available on Substack"
+date: "2026-11-30"
+description: "Quick announcement: the logicmatters blog is now mirrored on Substack"
+---
+
+Just to announce that the blog here at [logicmatters.net](https://logicmatters.net) is now mirrored at [logicmattersblog.substack.com](https://logicmattersblog.substack.com).
+
+Note: it is only the blog that will be replicated – you will need to come here to the original logicmatters site to find all the other content, like the five Big Red Logic Books.
+
+But if you already use Substack, you might prefer to follow blog posts by subscribing. (Subscriptions will always be free, and there are no paid options.)

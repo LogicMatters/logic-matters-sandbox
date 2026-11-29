@@ -33,12 +33,20 @@
     <lastmod>2026-07-04T10:14:07.866Z</lastmod>
   </url>
   <url>
+    <loc>https://logicmatters.net/blog/predicativism.html</loc>
+    <lastmod>2026-11-25T13:01:32.181Z</lastmod>
+  </url>
+  <url>
     <loc>https://logicmatters.net/blog/godel-lean-fra-angelico-schubert.html</loc>
     <lastmod>2026-07-04T14:01:17.498Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/a-new-version-of-ict.html</loc>
     <lastmod>2026-06-03T13:00:22.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/recent-readings.html</loc>
+    <lastmod>2026-09-09T15:39:17.804Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/hoffmann-limits-of-mathematics.html</loc>
@@ -57,20 +65,28 @@
     <lastmod>2026-07-04T10:22:07.208Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/desandre.html</loc>
-    <lastmod>2026-07-04T18:22:57.488Z</lastmod>
+    <loc>https://logicmatters.net/blog/arithcomp.html</loc>
+    <lastmod>2026-08-29T14:46:07.292Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/ict-the-third-edition.html</loc>
+    <lastmod>2026-06-03T13:00:22.974Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/index.html</loc>
     <lastmod>2026-06-06T12:48:01.175Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/partial-functions-and-churchs-thesis.html</loc>
-    <lastmod>2026-08-21T20:37:01.627Z</lastmod>
+    <loc>https://logicmatters.net/blog/postcard-fron-ljubljana.html</loc>
+    <lastmod>2026-07-04T10:12:04.341Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/the-big-red-logic-books-last-year-this-year.html</loc>
-    <lastmod>2026-07-04T14:07:23.681Z</lastmod>
+    <loc>https://logicmatters.net/blog/no-toast.html</loc>
+    <lastmod>2026-07-04T11:23:06.450Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/need-BML-plan.html</loc>
+    <lastmod>2026-08-06T11:38:27.774Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/new-issue-journal-for-the-philosophy-of-mathematics.html</loc>
@@ -89,195 +105,211 @@
     <lastmod>2026-06-03T13:00:22.960Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/open-logic.html</loc>
-    <lastmod>2026-07-04T10:17:32.344Z</lastmod>
+    <loc>https://logicmatters.net/blog/since-it-is-the-feast-of-the-annunciation.html</loc>
+    <lastmod>2026-06-03T13:00:22.988Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/index.html</loc>
-    <lastmod>2026-06-06T12:56:00.583Z</lastmod>
+    <loc>https://logicmatters.net/blog/proof-reading-with-a-bit-of-help-from-llms.html</loc>
+    <lastmod>2026-06-03T13:00:22.986Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/index.html</loc>
-    <lastmod>2026-09-06T16:35:43.427Z</lastmod>
+    <loc>https://logicmatters.net/blog/writing-from-k3.html</loc>
+    <lastmod>2026-11-23T09:39:30.934Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hilberts-foundationslogic-lectures.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+    <loc>https://logicmatters.net/blog/another-categorical-update.html</loc>
+    <lastmod>2026-08-21T20:56:34.106Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kleene_ml.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+    <loc>https://logicmatters.net/books/index.html</loc>
+    <lastmod>2026-06-02T06:54:41.170Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-absgen-search-order-asc.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hedman.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/roman-kossaks-model-theory-for-beginners copy.html</loc>
-    <lastmod>2026-06-09T15:35:10.044Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kossak.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/prestelldelzell.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/de-swart.html</loc>
-    <lastmod>2026-05-28T16:20:21.809Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/manzano.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/smith-the-laws-of-truth.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hodel.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hills-loeser.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/mileti-modern-mathematical-logic.html</loc>
-    <lastmod>2026-06-09T09:00:57.357Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/halbeisen-krapf-g-del-s-theorems-and-zermelo-s-axioms.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/mendelson.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/blog-category-name-ipt-search-orderby-post-date-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/schoenfield.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/enderton.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/berto.html</loc>
+    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-catwp-search-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-f-l-search-order-asc.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/logic-works.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/leary.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/mathematical-logic-exercises-and-solutions.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/cori-lascar-mathematical-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.802Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/the-metaphysics-of-logic.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/vdalen.html</loc>
     <lastmod>2026-05-28T16:20:21.813Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/bjorndahl.html</loc>
-    <lastmod>2026-06-28T06:51:46.369Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/roy-symbolic-logic.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/sider.html</loc>
     <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-ttp-search-order-asc.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/moerdijk-and-van-oosten-sets-models-and-proofs.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/johnstone.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-autonomy-search-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/forster.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/the-annotated-godel.html</loc>
+    <lastmod>2026-05-28T16:20:21.813Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/chiswellandhodges.html</loc>
-    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-kgfm-search-order-asc.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/index.html</loc>
-    <lastmod>2026-08-12T12:32:18.237Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/arbeiter-kennedy.html</loc>
-    <lastmod>2026-06-27T15:23:45.720Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hinman.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/goldsternandjudah.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/greg-restall-proofs-and-models-in-philosophical-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kreisels-interests.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/marker-an-invitation-to-mathematical-logic.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/westerstahl.html</loc>
-    <lastmod>2026-06-09T18:43:21.169Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/roman-kossaks-model-theory-for-beginners.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kunen-FM.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/kromer.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/bridge.html</loc>
-    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/formal-theories-truth.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/hellman-and-shapiro-on-mathematical-stucturalism.html</loc>
     <lastmod>2026-05-28T16:20:21.810Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/bellmach.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/avigad-full.html</loc>
+    <lastmod>2026-08-13T14:31:02.722Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/zach.html</loc>
+    <lastmod>2026-08-10T15:29:55.366Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/category-books-conceptions_of_set-search-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/buechner.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/kaye-the-mathematics-of-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/smullyan-a-beginners-guide-to-mathematical-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/kleene-metamath.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/eft.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/machover.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/srivastava-a-course-on-mathematical-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-r-s-search-order-asc.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/quick-book-note-pollard.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/rautenberg-a-concise-introduction-to-mathematical-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/john-burgess-set-theory.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/shapirov.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/loveland-hodel-sterrett-three-views-of-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/properties-propositions-and-the-concept-horse.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/jacquettes-frege.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/robbin.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/kirby.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/adrian-moore-on-godels-theorem-briefly.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/negative-type-theory.html</loc>
-    <lastmod>2026-05-28T16:20:21.739Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/colyvan.html</loc>
+    <lastmod>2026-05-28T16:20:21.802Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/serendipity.html</loc>
+    <loc>https://logicmatters.net/archive/pages/unrestricted-quantification.html</loc>
     <lastmod>2026-05-28T16:20:21.740Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/postcards-siena.html</loc>
+    <loc>https://logicmatters.net/archive/pages/university-reforms.html</loc>
     <lastmod>2026-05-28T16:20:21.740Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/logicism-godel.html</loc>
-    <lastmod>2026-06-01T15:26:12.134Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/countability.html</loc>
+    <loc>https://logicmatters.net/archive/pages/five-books-phil-logic.html</loc>
     <lastmod>2026-05-28T16:20:21.737Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/partial-functions-and-free-logic.html</loc>
+    <loc>https://logicmatters.net/archive/pages/phil-maths-reading-list.html</loc>
     <lastmod>2026-05-28T16:20:21.739Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/phq.html</loc>
-    <lastmod>2026-05-28T16:20:21.739Z</lastmod>
+    <loc>https://logicmatters.net/archive/pages/hintikka.html</loc>
+    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/does-maths-need-philosophy.html</loc>
+    <loc>https://logicmatters.net/archive/pages/lights-go-out.html</loc>
+    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/forgetting-turgenev.html</loc>
+    <lastmod>2026-07-17T16:02:25.047Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/lockdown-recommendations.html</loc>
+    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/broads-advice.html</loc>
     <lastmod>2026-05-28T16:20:21.737Z</lastmod>
   </url>
   <url>
@@ -477,208 +509,208 @@
     <lastmod>2026-05-28T16:20:21.737Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/broads-advice.html</loc>
+    <loc>https://logicmatters.net/archive/pages/kuratowski.html</loc>
+    <lastmod>2026-09-23T15:32:43.992Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/does-maths-need-philosophy.html</loc>
     <lastmod>2026-05-28T16:20:21.737Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/lockdown-recommendations.html</loc>
-    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/forgetting-turgenev.html</loc>
-    <lastmod>2026-07-17T16:02:25.047Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/lights-go-out.html</loc>
-    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/hintikka.html</loc>
-    <lastmod>2026-05-28T16:20:21.738Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/phil-maths-reading-list.html</loc>
+    <loc>https://logicmatters.net/archive/pages/phq.html</loc>
     <lastmod>2026-05-28T16:20:21.739Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/five-books-phil-logic.html</loc>
+    <loc>https://logicmatters.net/archive/pages/partial-functions-and-free-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.739Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/countability.html</loc>
     <lastmod>2026-05-28T16:20:21.737Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/university-reforms.html</loc>
+    <loc>https://logicmatters.net/archive/pages/logicism-godel.html</loc>
+    <lastmod>2026-06-01T15:26:12.134Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/archive/pages/postcards-siena.html</loc>
     <lastmod>2026-05-28T16:20:21.740Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/archive/pages/unrestricted-quantification.html</loc>
+    <loc>https://logicmatters.net/archive/pages/serendipity.html</loc>
     <lastmod>2026-05-28T16:20:21.740Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/colyvan.html</loc>
-    <lastmod>2026-05-28T16:20:21.802Z</lastmod>
+    <loc>https://logicmatters.net/archive/pages/negative-type-theory.html</loc>
+    <lastmod>2026-05-28T16:20:21.739Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/adrian-moore-on-godels-theorem-briefly.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/buechner.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kirby.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/robbin.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/jacquettes-frege.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/properties-propositions-and-the-concept-horse.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/loveland-hodel-sterrett-three-views-of-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/shapirov.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/john-burgess-set-theory.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/rautenberg-a-concise-introduction-to-mathematical-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/quick-book-note-pollard.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-r-s-search-order-asc.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/srivastava-a-course-on-mathematical-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/machover.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/eft.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kleene-metamath.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/smullyan-a-beginners-guide-to-mathematical-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kaye-the-mathematics-of-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/category-books-conceptions_of_set-search-order-asc.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/bellmach.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/zach.html</loc>
-    <lastmod>2026-08-10T15:29:55.366Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/avigad-full.html</loc>
-    <lastmod>2026-08-13T14:31:02.722Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/hellman-and-shapiro-on-mathematical-stucturalism.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/formal-theories-truth.html</loc>
     <lastmod>2026-05-28T16:20:21.810Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/kromer.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/bridge.html</loc>
+    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/kunen-FM.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/roman-kossaks-model-theory-for-beginners.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/westerstahl.html</loc>
+    <lastmod>2026-06-09T18:43:21.169Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/marker-an-invitation-to-mathematical-logic.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/kreisels-interests.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-kgfm-search-order-asc.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/greg-restall-proofs-and-models-in-philosophical-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/goldsternandjudah.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/hinman.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/arbeiter-kennedy.html</loc>
+    <lastmod>2026-06-27T15:23:45.720Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/index.html</loc>
+    <lastmod>2026-08-12T12:32:18.237Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/chiswellandhodges.html</loc>
+    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/forster.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-ttp-search-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/the-annotated-godel.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/roy-symbolic-logic.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/bjorndahl.html</loc>
+    <lastmod>2026-06-28T06:51:46.369Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/the-metaphysics-of-logic.html</loc>
     <lastmod>2026-05-28T16:20:21.813Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-autonomy-search-order-asc.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/johnstone.html</loc>
-    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/moerdijk-and-van-oosten-sets-models-and-proofs.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/mathematical-logic-exercises-and-solutions.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/sider.html</loc>
-    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/vdalen.html</loc>
-    <lastmod>2026-05-28T16:20:21.813Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/cori-lascar-mathematical-logic.html</loc>
-    <lastmod>2026-05-28T16:20:21.802Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/tyl/booknotes/leary.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/logic-works.html</loc>
     <lastmod>2026-05-28T16:20:21.811Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/tag-catwp-search-order-asc.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-f-l-search-order-asc.html</loc>
     <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/berto.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/schoenfield.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/mendelson.html</loc>
     <lastmod>2026-05-28T16:20:21.801Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/enderton.html</loc>
+    <loc>https://logicmatters.net/tyl/booknotes/halbeisen-krapf-g-del-s-theorems-and-zermelo-s-axioms.html</loc>
     <lastmod>2026-05-28T16:20:21.810Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/tyl/booknotes/blog-category-name-ipt-search-orderby-post-date-order-asc.html</loc>
-    <lastmod>2026-05-28T16:20:21.801Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/mileti-modern-mathematical-logic.html</loc>
+    <lastmod>2026-06-09T09:00:57.357Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/books/index.html</loc>
-    <lastmod>2026-06-02T06:54:41.170Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/hills-loeser.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/another-categorical-update.html</loc>
-    <lastmod>2026-08-21T20:56:34.106Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/hodel.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/proof-reading-with-a-bit-of-help-from-llms.html</loc>
-    <lastmod>2026-06-03T13:00:22.986Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/smith-the-laws-of-truth.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/since-it-is-the-feast-of-the-annunciation.html</loc>
-    <lastmod>2026-06-03T13:00:22.988Z</lastmod>
+    <loc>https://logicmatters.net/tyl/booknotes/manzano.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/de-swart.html</loc>
+    <lastmod>2026-05-28T16:20:21.809Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/prestelldelzell.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/kossak.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/roman-kossaks-model-theory-for-beginners copy.html</loc>
+    <lastmod>2026-06-09T15:35:10.044Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/hedman.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/tag-absgen-search-order-asc.html</loc>
+    <lastmod>2026-05-28T16:20:21.812Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/kleene_ml.html</loc>
+    <lastmod>2026-05-28T16:20:21.811Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/booknotes/hilberts-foundationslogic-lectures.html</loc>
+    <lastmod>2026-05-28T16:20:21.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/tyl/index.html</loc>
+    <lastmod>2026-09-06T16:35:43.427Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/index.html</loc>
+    <lastmod>2026-06-06T12:56:00.583Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/chiaroscuro59.html</loc>
+    <lastmod>2026-11-29T13:31:08.764Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/open-logic.html</loc>
+    <lastmod>2026-07-04T10:17:32.344Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/heart-troubles.html</loc>
+    <lastmod>2026-11-01T18:58:53.336Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/twenty-years-on-what-next.html</loc>
@@ -693,20 +725,28 @@
     <lastmod>2026-06-07T08:04:58.130Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/need-BML-plan.html</loc>
-    <lastmod>2026-08-06T11:38:27.774Z</lastmod>
+    <loc>https://logicmatters.net/blog/aug26_varia.html</loc>
+    <lastmod>2026-08-26T12:24:57.101Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/no-toast.html</loc>
-    <lastmod>2026-07-04T11:23:06.450Z</lastmod>
+    <loc>https://logicmatters.net/blog/the-big-red-logic-books-last-year-this-year.html</loc>
+    <lastmod>2026-07-04T14:07:23.681Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/postcard-fron-ljubljana.html</loc>
-    <lastmod>2026-07-04T10:12:04.341Z</lastmod>
+    <loc>https://logicmatters.net/blog/partial-functions-and-churchs-thesis.html</loc>
+    <lastmod>2026-08-21T20:37:01.627Z</lastmod>
   </url>
   <url>
-    <loc>https://logicmatters.net/blog/ict-the-third-edition.html</loc>
-    <lastmod>2026-06-03T13:00:22.974Z</lastmod>
+    <loc>https://logicmatters.net/blog/smiley.html</loc>
+    <lastmod>2026-10-24T16:07:58.973Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/proof-theory-revised.html</loc>
+    <lastmod>2026-09-06T13:23:47.590Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/desandre.html</loc>
+    <lastmod>2026-07-04T18:22:57.488Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/a-wittgenstein-problem.html</loc>
@@ -725,12 +765,20 @@
     <lastmod>2026-07-16T18:12:04.516Z</lastmod>
   </url>
   <url>
+    <loc>https://logicmatters.net/blog/substack.html</loc>
+    <lastmod>2026-11-29T19:42:05.444Z</lastmod>
+  </url>
+  <url>
     <loc>https://logicmatters.net/blog/begin-at-beginning.html</loc>
     <lastmod>2026-07-04T09:25:55.329Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/categorically-diverted.html</loc>
     <lastmod>2026-06-25T15:45:01.294Z</lastmod>
+  </url>
+  <url>
+    <loc>https://logicmatters.net/blog/elisabeth-brauss-wigmore-concert.html</loc>
+    <lastmod>2026-09-29T18:11:56.651Z</lastmod>
   </url>
   <url>
     <loc>https://logicmatters.net/blog/godels-theorems-and-logicisms-revisited.html</loc>
@@ -763,49 +811,5 @@
   <url>
     <loc>https://logicmatters.net/categories/categories-lists.html</loc>
     <lastmod>2026-06-06T09:05:06.123Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/aug26_varia.html</loc>
-    <lastmod>2026-08-26T12:24:57.101Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/arithcomp.html</loc>
-    <lastmod>2026-08-29T14:46:07.292Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/proof-theory-revised.html</loc>
-    <lastmod>2026-09-06T13:23:47.590Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/recent-readings.html</loc>
-    <lastmod>2026-09-09T15:39:17.804Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/archive/pages/kuratowski.html</loc>
-    <lastmod>2026-09-23T15:32:43.992Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/elisabeth-brauss-wigmore-concert.html</loc>
-    <lastmod>2026-09-29T18:11:56.651Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/smiley.html</loc>
-    <lastmod>2026-10-24T16:07:58.973Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/heart-troubles.html</loc>
-    <lastmod>2026-11-01T18:58:53.336Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/writing-from-k3.html</loc>
-    <lastmod>2026-11-23T09:39:30.934Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/predicativism.html</loc>
-    <lastmod>2026-11-25T13:01:32.181Z</lastmod>
-  </url>
-  <url>
-    <loc>https://logicmatters.net/blog/chiaroscuro59.html</loc>
-    <lastmod>2026-11-29T11:06:07.741Z</lastmod>
   </url>
 </urlset>
