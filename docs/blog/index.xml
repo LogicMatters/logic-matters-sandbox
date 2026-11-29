@@ -10,7 +10,28 @@
 <atom:link href="https://logicmatters.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Logic, philosophy of mathematics, and related topics.</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Chiaroscuro Quartet again</title>
+  <link>https://logicmatters.net/blog/chiaroscuro59.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://logicmatters.net/images/Chiaro_59.jpg" style="float: left; width: 200px; margin-right: 20px; margin-bottom: 10px;"></p>
+<p>Once upon a very long time ago, as a student, I was very much into films of the French <em>nouvelle vague</em> and their Italian counterparts. If I saw <em>Jules et Jim</em> once, I saw it four or five times. Like so many, I was a little in love with Monica Vitti. And with Anna Karina, especially in Godard’s <em>Band à part</em> and <em>Pierrot le fou</em>.</p>
+<p>But what most stayed with me from Godard’s <em>Une femme mariée</em> was not the film itself but the fragments of Beethoven that punctuate it. A music student friend told me these came from the slow movement of the third Rasumovsky Quartet, Op. 59, no. 3. I think I immediately bought an LP of it played by the Amadeus Quartet – a very real expense in those days – and ever since it has been one of my very favourite string quartets.</p>
+<p>In more recent years, my ideal recording of the third Rasumovsky has been the one in the now classic Beethoven cycle by the Takács Quartet. They play the slow movement, with those cello phrases that once so captivated me, just perfectly – or so it has always seemed to me: tenderly, expansively, hauntingly.</p>
+<p>But I am always interested in new recordings of Op. 59, no. 3, and now this is one by another quartet I hugely admire, the Chiaroscuro. And at first their performance of that slow movement came as a shock. Where the Takács take over ten minutes, the Chiaroscuro play at a <em>much</em> more sprightly pace, finishing the movement in just over eight. Very possibly though, this is closer to what Beethoven intended, as the movement is marked <em>Andante con moto quasi allegretto</em>. And the Chiaroscuro’s gut strings still give the movement an appropriately plangent note. This perhaps won’t replace the Takács account in my affections, but it is wonderful playing,</p>
+<p>The third Rasumovsky is accompanied on the new CD by a characteristically fine performance of the ‘Serioso’ Quartet, Op. 95 – and then the Chiaroscuro attack the <em>Grosse Fuge</em>, Op. 133, with intense verve, the gut strings again making for a surely distinctive experience. Another superb disc.</p>
+
+
+
+ ]]></description>
+  <guid>https://logicmatters.net/blog/chiaroscuro59.html</guid>
+  <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>New book on predicativism</title>
   <link>https://logicmatters.net/blog/predicativism.html</link>
@@ -37,10 +58,10 @@ ennui</p>
 </blockquote>
 <p><span style="margin-left: 1in;">Rae Armantrout, “Results”</span></p>
 <hr>
-<p>I have been temporarily banishing, or at least redistributing, ennui in hospital by looking at the Introduction and Overview to a forthcoming book of essays on predicativism edited by Laura Crosilla, Øystein Linnebo, and Michael Rathjen. <a href="https://academic.oup.com/book/63460/chapter/577772313">It is freely available here.</a></p>
-<p>Laura Cosilla contributes two sections. She first sketches Weyl’s evolving and varying ideas on the foundations of mathematics, though his predicativism will be the focus of this book. Then she has a section on Predicativity Beyond Weyl.</p>
-<p>The remaining long section gives thumbnail sketches of the sixteen contributions in the book, with indications of many intriguing papers for anyone with a prior interest in predicativism. This looks a very worthwile collection.</p>
-<p>(Those relatively new to predicativism, or sceptical about its current significance, might want to see if their interest is piqued by two <em>SEP</em> contribitions: <a href="https://plato.stanford.edu/entries/philosophy-mathematics/">the elementary Section §2.4 in the general entry on the Philosophy of Mathematics</a> And then for the setting for modern concerns with predicativism see the entry on <a href="https://plato.stanford.edu/entries/reverse-mathematics/.">Reverse Mathematics</a>)</p>
+<p>I have had to revise what I’m waiting for and have been temporarily banishing, or at least redistributing, ennui in hospital by looking at the Introduction and Overview to a forthcoming book of essays on predicativism edited by Laura Crosilla, Øystein Linnebo, and Michael Rathjen. <a href="https://academic.oup.com/book/63460/chapter/577772313">It is freely available here.</a></p>
+<p>Laura Crosilla contributes two sections. She first sketches Weyl’s evolving and varying ideas on the foundations of mathematics, though his predicativism will be the focus of this book. Then she has a section on Predicativity Beyond Weyl.</p>
+<p>The remaining long section gives thumbnail sketches of the sixteen contributions in the book, with indications of many intriguing papers for anyone with a prior interest in predicativism. This looks a very worthwhile collection.</p>
+<p>(Those relatively new to predicativism, or sceptical about its current significance, might want to see if their interest is piqued by two <em>SEP</em> pieces: <a href="https://plato.stanford.edu/entries/philosophy-mathematics/">the elementary §2.4 in the general entry on the Philosophy of Mathematics</a> And then for the setting for modern concerns with predicativism see the entry on <a href="https://plato.stanford.edu/entries/reverse-mathematics/">Reverse Mathematics</a>)</p>
 
 
 
@@ -451,69 +472,6 @@ Hardly very grave foul-ups, perhaps. But annoying, when otherwise the move has g
  ]]></description>
   <guid>https://logicmatters.net/blog/new-version-website.html</guid>
   <pubDate>Tue, 02 Jun 2026 23:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Twenty years on, what next?</title>
-  <link>https://logicmatters.net/blog/twenty-years-on-what-next.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>
-The Logic Matters blog started on 9 March 2006. Bother! – I missed its twentieth birthday. Raise a belated glass, as that was a milestone of sorts.
-</p>
-<p>
-I do plan to continue with the blog and website, maybe in a less active way. But I am going to experiment (initially in a local sandbox) with moving from having an expensively hosted WordPress site to using a Static Site Generator like Quarto for a site freely hosted on Github. Three reasons:
-</p>
-<ul class="wp-block-list">
-<li>
-As I say, expense. Hosting plus various paid WordPress plug-ins for security etc. costs in the region of £400 a year. This cost is only partially met by the small royalties I get from the Logic Matters books (the prices are set at the minimum possible, just rounded up, and I’d like to continue that student-friendly policy).
-</li>
-<li>
-WordPress bloat. Managing and trouble-shooting can occasionally be annoying.
-</li>
-<li>
-But mainly, future-proofing. A legacy Github website can continue to serve up Logic Matters pdfs for as long as there is any interest, without needing someone to maintain an expensive WordPress site.
-</li>
-</ul>
-<p>
-Predictably, after twenty years, there is a real mess behind the scenes here, and Something Ought To Be Done to tidy things up. A year or two ago I wouldn’t have wanted to devote the time and learning effort to moving to Github, wrangling with CSS, and the like. But one thing that Gemini and friends really excel at is patiently holding your hand through such nerdy tasks. So I think now could be the time at least to experiment.
-</p>
-<hr>
-<div class="hanging">
-<p><em>Aron T comments:</em> Congrats on this twentieth anniversary. I have only been following you for less than half that time, but this site and all your work is fantastic. Thanks so much and wishing you many more productive years.</p>
-<p>I would highly encourage you to work with an LLM in setting up a GitHub site. I did that for my personal math studies site (Julia and LaTex all around) and it saved me tons of work. Just remember to always verify/carefully check everything it suggests and builds.</p>
-</div>
-<p>
-</p>
-<div class="hanging">
-<p><em>PS replies:</em> Thanks, Aron. Glad you find the site useful!</p>
-<p>I’m using Gemini for general guidance and hand-holding for the site rebuild, and heavily using Claude Code for the actual coding in VS Code – which is frankly pretty amazing to a newbie. (I can say, roughly, duplicate such-and-such chunk of the existing site, making new pages, preserving links, tidying away all the Wordpress cruft, and lo and behold, off it goes and does the job, with only a few minor tweaks needed to get it right. I just can’t imagine doing this without an LLM assistant.)</p>
-</div>
-<p>
-</p>
-<div class="hanging">
-<p><em>Rowsety Moid comments</em> I’m curious about what coding Claude did and what language(s) it used.</p>
-<p>Also, how understandable is the code.</p>
-<p>(I’m not a fan of “coding” as a term, btw. It’s largely replaced “programming” but makes the whole thing sound like low-level clerical work.)</p>
-</div>
-<p>
-</p>
-<div class="hanging">
-<p><em>PS replies</em> Claude’s coding tasks were mainly (I think) writing Python scripts to bulk process old WordPress posts, using the data to build new nice Markdown files, and otherwise to wrangle with CSS. Low level tasks no doubt, but beyond my pay grade!</p>
-</div>
-<p>
-</p>
-<div class="hanging">
-<p><em>Aron T comments</em> As someone who has worked in the software technology field for over fifty years, the “coding” vs “programming” distinction you make is actually an excellent way to describe the difference between LLMs and humans. LLMs are extremely useful at taking over low-level clerical tasks from programmers. Human programmers are the thinkers, architects and designers. The increase in productivity LLMs bring is equivalent to the large increase in productivity I felt in college when I moved from punched cards to green screen terminals. The hype that LLMs will replace human programmers is just that-hype.</p>
-</div>
-
-
-
- ]]></description>
-  <guid>https://logicmatters.net/blog/twenty-years-on-what-next.html</guid>
-  <pubDate>Fri, 22 May 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
