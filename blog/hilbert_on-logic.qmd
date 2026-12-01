@@ -18,7 +18,7 @@ description: "A warm recommendation of an old paper by Gregory Moore on Hilbert 
 > |
 > | in fresh fog.
 
-::: {.text-end}
+::: {.text-end .mb-4}
 --- Rae Armantrout, 'In Place'
 :::
 
