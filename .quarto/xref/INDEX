@@ -634,5 +634,8 @@
   },
   "blog/substack.qmd": {
     "substack.html": "f21a5e61"
+  },
+  "blog/hilbert_on-logic.qmd": {
+    "hilbert_on-logic.html": "e91344b4"
   }
 }
