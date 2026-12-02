@@ -10,7 +10,40 @@
 <atom:link href="https://logicmatters.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Logic, philosophy of mathematics, and related topics.</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>On the AI proof of the Riemann Hypothesis</title>
+  <link>https://logicmatters.net/blog/green-on-riemann.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<blockquote class="blockquote">
+<div class="line-block">Attention wanes.<br>
+<br>
+The ability<br>
+to arrive<br>
+<br>
+from scattered locations<br>
+at one time,<br>
+<br>
+making a picture appear,<br>
+wanes.</div>
+</blockquote>
+<div class="text-end mb-4">
+<p>— Rae Armantrout, from ‘Poem’</p>
+</div>
+<p>The mathematician Ben Green – yes, he of the Green–Tao Theorem and much more – has written a very interesting <a href="https://www.lrb.co.uk/blog/2026/december/unnatural-maths">blog post for the <em>London Review of Books</em> on the AI proof of the Riemann Hypothesis</a>. Well worth reading.</p>
+<p>As Green notes, the many existing, widely scattered ingredients of the Alpöge-plus-Claude proof do not assemble into a satisfying picture. And he adds: ‘It seems possible to me that AI will uncover a new world of “unnatural proofs” in mathematics, along lines that no human would have thought to follow, which cannot be distilled down to arguments we find conceptually satisfying.’</p>
+<p>Which makes for a nice question: can we say anything general, and conceptually satisfying, about what does make for the kind of ‘conceptually satisfying’ proof which we are currently missing?</p>
+
+
+
+ ]]></description>
+  <guid>https://logicmatters.net/blog/green-on-riemann.html</guid>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Hilbert on logic</title>
   <link>https://logicmatters.net/blog/hilbert_on-logic.html</link>
@@ -34,8 +67,8 @@ swaying,<br>
 <br>
 in fresh fog.</div>
 </blockquote>
-<div class="text-end">
-<p>— Rae Armantrout, ‘In Place’</p>
+<div class="text-end mb-4">
+<p>— Rae Armantrout, from ‘In Place’</p>
 </div>
 <p>What are we to make of AI proving the (Generalized) Riemann Hypothesis? How are we to react?</p>
 <p>I am still in fresh fog about this. But one thing I want to think about more is this: how <em>should</em> we regard rather long (or <em>very</em> long) proofs, given any reasonable posit that a satisfactory proof should in some sense be explanatory? I will return to this. So for now, here is a much more humdrum post.</p>
@@ -46,7 +79,7 @@ in fresh fog.</div>
 <p>When Moore was writing, Hilbert’s lectures from the relevant period were, I think, only available in the library of the Mathematical Institute of Göttingen University.</p>
 <p>But as I noted in <a href="https://logicmatters.net/tyl/booknotes/hilberts-foundationslogic-lectures.html">a 2013 blog post</a>, there is a Springer volume, <em>David Hilbert’s Lectures on the Foundations of Arithmetic and Logic, 1917–1933</em> (with extensive introductions in English), which reproduces the German texts of Hilbert’s lecture courses from those years, including the logical ones which Moore refers to. When I originally posted about that volume, I regretted the lack of translations from the German: but that is simply not an issue now. You just give Claude, for example, some sections from the book, and it returns what look to me to be quite excellent translations.</p>
 <hr>
-<p>I do have the general view that all academic papers should become open access after a certain number of years – and the nearly thirty years since Moore’s paper was published are surely more than enough. But I don’t want to lose Jstor privileges, so I had better not repost the paper here. However, you have my email …</p>
+<p>I do have the general view that all academic papers should become open access after a certain number of years – and the nearly thirty years since Moore’s paper was published are surely more than enough. But I don’t want to lose Jstor privileges, so I had better not repost the paper here. It was originally published in a journal called <em>Theoria</em> now published by the University of the Basque Country (so not the familiar Swedish journal of the same name). If you have difficulties accessing, you have my email …</p>
 
 
 
@@ -117,7 +150,7 @@ of the Chinese elm leaves<br>
 redistributes<br>
 ennui</p>
 </blockquote>
-<p><span style="margin-left: 1in;">Rae Armantrout, “Results”</span></p>
+<p><span style="margin-left: 1in;">Rae Armantrout, from “Results”</span></p>
 <hr>
 <p>I have had to revise what I’m waiting for and have been temporarily banishing, or at least redistributing, ennui in hospital by looking at the Introduction and Overview to a forthcoming book of essays on predicativism edited by Laura Crosilla, Øystein Linnebo, and Michael Rathjen. <a href="https://academic.oup.com/book/63460/chapter/577772313">It is freely available here.</a></p>
 <p>Laura Crosilla contributes two sections. She first sketches Weyl’s evolving and varying ideas on the foundations of mathematics, though his predicativism will be the focus of this book. Then she has a section on Predicativity Beyond Weyl.</p>
@@ -464,33 +497,6 @@ Hardly very grave foul-ups, perhaps. But annoying, when otherwise the move has g
  ]]></description>
   <guid>https://logicmatters.net/blog/open-logic.html</guid>
   <pubDate>Wed, 10 Jun 2026 23:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Settling in – and a PHQ concert</title>
-  <link>https://logicmatters.net/blog/settling-in.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>The domain name logicmatters.net now points to this new site freely hosted on GitHub. Which has all been quick! It has indeed been quite a fun, fast, mildly nerdy, journey from the old WordPress site. So here are brief notes about the state of play as the site settles in (though sensible readers will probably want to skip straight on to the terrific new Pavel Haas Quartet video linked below).</p>
-<ul>
-<li><p>As you will see, only recent blog posts (and comments) have been copied across from the old WordPress site. However, you can find some of the more interesting(?) <a href="../archive/">older posts archived here</a>. And I will add more to the archive when the spirit moves me – there are only about 1850 posts from twenty years of blogging to read through again, with rather mixed feelings too.</p></li>
-<li><p>As you will also see, there is no longer a Wordpress-style comment system. I could set up the heavy-duty GitHub-based app, but this in fact seems wild overkill for a blog which gets only a few comments a month. Instead, every blog post invites you to send comments by email or to discuss on Mastodon, and I’ll manually copy in any contributions of general interest (if the sender is happy). We’ll see how that works.</p></li>
-<li><p>The blog preview page gives the new RSS feed address, though I have set up a redirect on Cloudflare and so the old feed address should still work.</p></li>
-<li><p>I have preserved a fair amount of the old site’s folder structure, so external links that pointed to the old site should often still work. When the initial dust has settled I will set up redirects for any frequently used broken links.</p></li>
-<li><p>As mentioned before, I did wonder about pensioning off the LaTeX for Logicians pages (dating originally from way back). But, somewhat to my surprise, Google Analytics reported that they have still in fact been getting signifcant traffic. So there is now a revised, somewhat leaner, suite of pages which may still have some use.</p></li>
-</ul>
-<p>But no more nerdy procrastination, then: I have no excuse not to get back to revising <em>Beginning Mathematical Logic</em>.</p>
-<hr>
-<p>And now for something outstanding. At Wigmore Hall, The Pavel Haas Quartet with – after the interval – Boris Giltburg (piano) and Petr Ries (double bass) perform Dvorak’s ‘American’ Quartet and Schubert’s Trout Quintet. Simply wonderful performances.</p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/Qj2cPuj6vro" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-
-
-
- ]]></description>
-  <guid>https://logicmatters.net/blog/settling-in.html</guid>
-  <pubDate>Fri, 05 Jun 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

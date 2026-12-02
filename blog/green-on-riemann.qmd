@@ -1,0 +1,26 @@
+---
+title: "On the AI proof of the Riemann Hypothesis"
+date: "2026-12-02"
+description: "Links to a very interesting LRB blog post by the mathematician Ben Green."
+---
+
+> | Attention wanes.
+> |
+> | The ability
+> | to arrive
+> |
+> | from scattered locations
+> | at one time,
+> |
+> | making a picture appear,
+> | wanes.
+
+::: {.text-end .mb-4}
+--- Rae Armantrout, from ‘Poem’
+:::
+
+The mathematician Ben Green -- yes, he of the Green--Tao Theorem and much more -- has written a very interesting [blog post for the *London Review of Books* on the AI proof of the Riemann Hypothesis](https://www.lrb.co.uk/blog/2026/december/unnatural-maths). Well worth reading.
+
+As Green notes, the many existing, widely scattered ingredients of the Alpöge-plus-Claude proof do not assemble into a satisfying picture. And he adds: ‘It seems possible to me that AI will uncover a new world of “unnatural proofs” in mathematics, along lines that no human would have thought to follow, which cannot be distilled down to arguments we find conceptually satisfying.’
+
+Which makes for a nice question: can we say anything general, and conceptually satisfying, about what does make for the kind of ‘conceptually satisfying’ proof which we are currently missing?

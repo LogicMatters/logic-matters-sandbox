@@ -19,7 +19,7 @@ description: "A warm recommendation of an old paper by Gregory Moore on Hilbert 
 > | in fresh fog.
 
 ::: {.text-end .mb-4}
---- Rae Armantrout, 'In Place'
+--- Rae Armantrout, from 'In Place'
 :::
 
 What are we to make of AI proving the (Generalized) Riemann Hypothesis? How are we to react?

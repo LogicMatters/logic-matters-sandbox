@@ -637,5 +637,8 @@
   },
   "blog/hilbert_on-logic.qmd": {
     "hilbert_on-logic.html": "e91344b4"
+  },
+  "blog/green-on-riemann.qmd": {
+    "green-on-riemann.html": "03e1e896"
   }
 }
