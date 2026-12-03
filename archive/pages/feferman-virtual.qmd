@@ -1,0 +1,39 @@
+---
+title: "Feferman's virtual book: Logic, Mathematics, and Conceptual Structuralism"
+date: 2021-05-01
+aliases:
+  - /2021/05/01/fefermans-logic-mathematics-and-conceptual-structuralism/
+---
+
+In the 2018 collection of articles *Feferman on Foundations*, we learn that shortly before his death Sol Feferman proposed to OUP a sequel to his terrific volume of papers *In the Light of Logic*. He wanted to collect together some more of his later papers of broader philosophical interest, under the suggested title *Logic, Mathematics, and Conceptual Structuralism.*
+
+Sadly the proposal seems not to have been taken up. However, but apart from any introduction he might have written, the book does exist in a virtual state, as all the papers are on Feferman's website. So here is his proposed Table of Contents, linked to the papers which are divided into five groups (hopefully I've linked to the right targets!) :
+
+I. My Route
+
+- [Philosophy of mathematics: 5 questions](https://math.stanford.edu/~feferman/papers/philmathfive.pdf).
+
+II. The Mathematical Mind
+
+- [Mathematical intuition vs. mathematical monsters](https://math.stanford.edu/~feferman/papers/intuition.pdf).
+- [And so on… Reasoning with infinite diagrams](https://math.stanford.edu/~feferman/papers/And_so_on(pub).pdf).
+- [Gödel's incompleteness theorems, free will, and mathematical thought](https://math.stanford.edu/~feferman/papers/GodelFreeWill.pdf).
+
+III. What is Classical Logicality?
+
+- [Tarski's conceptual analysis of semantical notions](https://math.stanford.edu/~feferman/papers/conceptanalysis.pdf).
+- [Logic, logics, and logicism](https://math.stanford.edu/~feferman/papers/logiclogicism.pdf).
+- [Set-theoretical invariance criteria for logicality.](https://math.stanford.edu/~feferman/papers/InvCriteriaLogic.pdf)
+- [Which quantifiers are logical? A combined semantical and inferential criterion](https://math.stanford.edu/~feferman/papers/WhichQsLogical(text).pdf)
+
+IV. Conceptual Structuralism
+
+- [Logic, mathematics, and conceptual structuralism](https://math.stanford.edu/~feferman/papers/Logic_Math_ConceptStructuralism.pdf).
+- [Conceptions of the continuum](https://math.stanford.edu/~feferman/papers/Continuum-I.pdf).
+
+V. New Axioms for Mathematics?
+
+- [Does mathematics need new axioms?](https://math.stanford.edu/~feferman/papers/newaxioms.pdf)
+- [Is the Continuum Hypothesis a definite mathematical problem?](https://math.stanford.edu/~feferman/papers/IsCHdefinite.pdf)
+
+Some of these pieces are rightly very well known; others I haven't come across before -- so I'm now really looking forward to reading this virtual book.

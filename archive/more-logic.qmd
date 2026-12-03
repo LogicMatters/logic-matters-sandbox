@@ -19,6 +19,7 @@ page-layout: article
 1. [A query about countability](pages/countability.qmd)
 1. [Negative type theory](pages/negative-type-theory.qmd)
 1. [What is so great about Kuratowski pairs?](pages/kuratowski.qmd)
+1. [Feferman's virtual book](pages/feferman-virtual.qmd)
 
 ### A few papers and handouts
 
