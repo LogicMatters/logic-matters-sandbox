@@ -18,6 +18,6 @@ listing:
   filter-ui: false   # Hides the search bar
 ---
 
-[*Click on a title to see the full post. RSS feed: https://logicmatters.net/blog/index.xml*]{.small .text-muted}
+[*Click on a title to see the full post. This blog (but only the blog) is mirrored at https://logicmattersblog.substack.com. There is an RSS feed at https://logicmatters.net/blog/index.xml*]{.small .text-muted}
 
 <hr>
