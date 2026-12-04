@@ -85,6 +85,7 @@ Over the years, I have written more than a hundred short notes (or occasionally 
 37. [Roy, _Symbolic Logic_, 2023.](roy-symbolic-logic.qmd)
 38. [Rush, _The Metaphysics of Logic_, 2014.](the-metaphysics-of-logic.qmd)
 39. [Shapiro, _Varieties of Logic_, 2014.](shapirov.qmd)
+40. [Srivastava, _An Introduction to Naïve Set Theory and its Applications_, 2024.](srivastava-sets.qmd)
 40. [Sider, _Logic for Philosophy_, 2012.](sider.qmd)
 41. [Smith, N., _Logic: The Laws of Truth_, 2012.](smith-the-laws-of-truth.qmd)
 42. [de Swart, H., _Philosophical and Mathematical Logic_, 2018.](de-swart.qmd)
