@@ -1,0 +1,11 @@
+---
+title: "Minor updates to Logic Matters site"
+date: "2026-12-05"
+description: "I have removed a few errors from the website and added to the archive"
+---
+
+A maintenance upgrade, then!
+
+1. The most interesting addition to the archive is a post presenting a [virtual book by Sol Feferman](https://logicmatters.net/archive/pages/feferman-virtual.html) -- this links to the papers that he planned to include in a sequel to *In the Light of Reason*.
+2. I am planning to go though a local copy of the old blog, year by year, adding to [the archive pages](https://logicmatters.net/archive/) any sufficiently interesting but currently unsaved pieces. From 2025, I have now added a book note on [Srivastava's *An Introduction to Naïve Set Theory and its Applications, 2024](https://logicmatters.net/tyl/booknotes/srivastava-sets.html), and have also archived a couple of art-related posts in the new 'Art' section on the [More writings page](https://logicmatters.net/archive/blog-writing.html).
+3. I have repaired a couple of broken links on the site, and removed a mendacious link pointing to never-written answers to a set of logic exercises.

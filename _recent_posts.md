@@ -1,1 +1,1 @@
-Recent posts: [Blog now available on Substack](blog/substack.qmd) (30 November 2026), [Hilbert on logic](blog/hilbert_on-logic.qmd) (1 December 2026), [On the AI proof of the Riemann Hypothesis](blog/green-on-riemann.qmd) (2 December 2026)
+Recent posts: [Hilbert on logic](blog/hilbert_on-logic.qmd) (1 December 2026), [On the AI proof of the Riemann Hypothesis](blog/green-on-riemann.qmd) (2 December 2026), [Minor updates to Logic Matters site](blog/minor-updates.qmd) (5 December 2026)

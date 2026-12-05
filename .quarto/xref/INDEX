@@ -658,5 +658,8 @@
   },
   "archive/pages/postcard-from-amsterdam.qmd": {
     "postcard-from-amsterdam.html": "64491986"
+  },
+  "blog/minor-updates.qmd": {
+    "minor-updates.html": "90e7aee2"
   }
 }
