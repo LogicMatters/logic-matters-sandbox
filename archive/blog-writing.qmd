@@ -34,6 +34,11 @@ Along with the book notes and other posts on logic and the philosophy of mathema
 - [The Pavel Haas Quartet's Schubert](pages/phq.qmd)
 - [Peter Cropper, 1945–2015](pages/peter-cropper.qmd)
 
+#### Art
+
+- [Postcard from Amsterdam](pages/postcard-from-amsterdam.qmd)
+- [Carpaccio at the Scuola Dalmata](pages/carpaccio.qmd)
+
 #### Life
 
 - [The book problem](pages/book-problem.qmd)
