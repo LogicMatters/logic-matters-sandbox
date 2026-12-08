@@ -18,6 +18,7 @@ Along with the book notes and other posts on logic and the philosophy of mathema
 
 #### Philosophy
 
+- [Philodemus](pages/philodemus.qmd)
 - [So what is it all about then?](pages/whats-it-all-about.qmd)
 - [What should philosophy PhDs have read?](pages/phd-readings.qmd)
 - [C.D. Broad's advice on writing](pages/broads-advice.qmd) [very short but invaluable, say I!]
