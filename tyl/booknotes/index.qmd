@@ -8,7 +8,7 @@ Over the years, I have written more than a hundred short notes (or occasionally 
 
 ### Some wider-ranging mathematical logic books
 
-1. [Adamowicz & Zbierski, _Logic of Mathematics_, 1977.](adamzbiers.qmd)
+1. [Adamowicz & Zbierski, _Logic of Mathematics_, 1997.](adamzbiers.qmd)
 1. [Avigad, _Mathematical Logic and Computation_, 2023.](avigad-full.qmd)
 2. [Bell & Machover, _A Course in Mathematical Logic_, 1977.](bellmach.qmd)
 3. [Chiswell & Hodges, _Mathematical Logic_, 2007.](chiswellandhodges.qmd)
