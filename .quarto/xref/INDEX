@@ -661,5 +661,8 @@
   },
   "blog/minor-updates.qmd": {
     "minor-updates.html": "90e7aee2"
+  },
+  "tyl/booknotes/adamzbiers.qmd": {
+    "adamzbiers.html": "868b30f5"
   }
 }
