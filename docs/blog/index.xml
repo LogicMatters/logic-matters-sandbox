@@ -10,7 +10,30 @@
 <atom:link href="https://logicmatters.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Logic, philosophy of mathematics, and related topics.</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Learning from Weyl, Chs 1–3</title>
+  <link>https://logicmatters.net/blog/weyl.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>As I previously announced, there is a newly published collection of papers edited by Laura Crosilla, Øystein Linnebo and Michael Rathjen, under the title <em>Pillars of Enduring Strength: Learning from Hermann Weyl</em> (OUP, 2026). I plan to look at the book’s seventeen chapters in turn.</p>
+<p>Note: the book’s focus is both narrower and broader than the title might suggest. Despite Weyl’s wide-ranging work over a long career, these essays focus on just one of his themes, namely predicativism; but they also consider developments of the theme going well beyond Weyl.</p>
+<p>So our question will be: what can we learn by revisiting <em>Das Kontinuum</em> and the later writings of those sympathetic to versions of predicativism?</p>
+<hr>
+<p>I have already briefly commented on Ch. 1, the editors’ ‘Introduction and Overview’. Ch. 2 is a four-page note by the late Dagfinn Føllesdal, ‘Living with Weyl’, which is of no general interest. So, moving on, Ch. 3 is a typically lucid piece by José Ferreirós, ‘A Pattern of Second Thoughts: Weyl on Set Theory’. This is largely devoted to reminding us that Weyl’s negative second thoughts, after his initial Cantorian phase, followed a pattern common among distinguished contemporaries.</p>
+<p>Weyl was, as Ferreirós nicely puts it, “no lone wolf”: in particular, the French analysts Lebesgue, Borel, and Baire also had second thoughts about Cantorian set theory and expressed similar doubts about the meaningfulness of the idea of arbitrary infinite sets and about Zermelo’s full Axiom of Choice. Thus, as quoted by Ferreirós, Lebesgue found Zermelo’s treatment of choice “too little kroneckerian to attribute a sense to it”; Baire also “refused to attach a sense to” the idea of unspecifiable choices from infinite sets; Borel found the idea of an uncountable infinity of choices “devoid of sense”.</p>
+<p>So note: the worry expressed here isn’t just that Cantor/Zermelo set theory goes beyond what we need for ordinary mathematical purposes; this isn’t just an epistemic claim that we haven’t good reason to accept full-blown standard set theory. The claim is that, on reflection, it doesn’t really make good sense. Weyl seems to concur, writing in <em>Das Kontinuum</em>, again as quoted by Ferreirós, “The notion that an infinite set is an ‘aggregate’ brought together by infinitely many acts of selection … is nonsensical”.</p>
+<p>This context-setting is very clearly done, and Ferreirós says rather more to elaborate on Weyl’s negative position. But, to be frank, details apart, little will be news to most readers who have already encountered Weyl’s predicativism. We will have to wait for later papers to get explorations and assessments of Weyl’s positive claims.</p>
+
+
+
+ ]]></description>
+  <guid>https://logicmatters.net/blog/weyl.html</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Minor updates to Logic Matters site</title>
   <link>https://logicmatters.net/blog/minor-updates.html</link>
@@ -440,36 +463,6 @@ ennui</p>
  ]]></description>
   <guid>https://logicmatters.net/blog/postcard-fron-ljubljana.html</guid>
   <pubDate>Sun, 21 Jun 2026 23:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Apologies</title>
-  <link>https://logicmatters.net/blog/apologies.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>
-Two apologies are in order. First, those clicking on saved links pointing to Logic Matters will often have been getting “Page not found” errors since the site moved to GitHub. This was inevitable, given that the ramshackle old folder structure got cleaned up in the move, so URLs for many particular pages will have changed.
-</p>
-<p>
-But what was not inevitable is that I didn’t have the gumption (until Gemini gave me a talking-to) to set up a friendly 404.html page that actually <em>tells you</em> that things have moved around, so you should simply go to the new front page and, if necessary, use the search button. Sorry about that!
-</p>
-<p>
-That glitch was due to ignorance. Another was due to sheer forgetfulness. A small number of people still used the old-tech facility on the WordPress site to have email notices automatically sent whenever the blog was updated. There isn’t a built-in facility for a Quarto site on GitHub to do that; and to keep things simple and cost-free, I decided against using an external service.
-</p>
-<p>
-I had intended, then, to send out a last email or two, before I lost functional access to the WordPress site, saying “These emails will cease: if you want to continue to get alerts of updates, why not use the RSS feed?”. But I simply forgot in the kerfuffle of moving. Sorry about that too!
-</p>
-<p>
-Hardly very grave foul-ups, perhaps. But annoying, when otherwise the move has gone so smoothly.
-</p>
-
-
-
- ]]></description>
-  <guid>https://logicmatters.net/blog/apologies.html</guid>
-  <pubDate>Thu, 11 Jun 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,20 @@
+---
+title: "Learning from Weyl, Chs 1–3"
+date: "2026-12-11"
+---
+
+As I previously announced, there is a newly published collection of papers edited by Laura Crosilla, Øystein Linnebo and Michael Rathjen, under the title *Pillars of Enduring Strength: Learning from Hermann Weyl* (OUP, 2026). I plan to look at the book's seventeen chapters in turn.
+
+Note: the book's focus is both narrower and broader than the title might suggest. Despite Weyl's wide-ranging work over a long career, these essays focus on just one of his themes, namely predicativism; but they also consider developments of the theme going well beyond Weyl.
+
+So our question will be: what can we learn by revisiting *Das Kontinuum* and the later writings of those sympathetic to versions of predicativism?
+
+---
+
+I have already briefly commented on Ch. 1, the editors' 'Introduction and Overview'. Ch. 2 is a four-page note by the late Dagfinn Føllesdal, 'Living with Weyl', which is of no general interest. So, moving on, Ch. 3 is a typically lucid piece by José Ferreirós, 'A Pattern of Second Thoughts: Weyl on Set Theory'. This is largely devoted to reminding us that Weyl's negative second thoughts, after his initial Cantorian phase, followed a pattern common among distinguished contemporaries.
+
+Weyl was, as Ferreirós nicely puts it, "no lone wolf": in particular, the French analysts Lebesgue, Borel, and Baire also had second thoughts about Cantorian set theory and expressed similar doubts about the meaningfulness of the idea of arbitrary infinite sets and about Zermelo's full Axiom of Choice. Thus, as quoted by Ferreirós, Lebesgue found Zermelo's treatment of choice "too little kroneckerian to attribute a sense to it"; Baire also "refused to attach a sense to" the idea of unspecifiable choices from infinite sets; Borel found the idea of an uncountable infinity of choices "devoid of sense".
+
+So note: the worry expressed here isn't just that Cantor/Zermelo set theory goes beyond what we need for ordinary mathematical purposes; this isn't just an epistemic claim that we haven't good reason to accept full-blown standard set theory. The claim is that, on reflection, it doesn't really make good sense. Weyl seems to concur, writing in *Das Kontinuum*, again as quoted by Ferreirós, "The notion that an infinite set is an 'aggregate' brought together by infinitely many acts of selection ... is nonsensical".
+
+This context-setting is very clearly done, and Ferreirós says rather more to elaborate on Weyl's negative position. But, to be frank, details apart, little will be news to most readers who have already encountered Weyl's predicativism. We will have to wait for later papers to get explorations and assessments of Weyl's positive claims.

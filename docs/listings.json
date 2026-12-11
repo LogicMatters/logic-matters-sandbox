@@ -2,6 +2,7 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/weyl.html",
       "/blog/minor-updates.html",
       "/blog/green-on-riemann.html",
       "/blog/hilbert_on-logic.html",

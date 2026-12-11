@@ -1,1 +1,1 @@
-Recent posts: [Hilbert on logic](blog/hilbert_on-logic.qmd) (1 December 2026), [On the AI proof of the Riemann Hypothesis](blog/green-on-riemann.qmd) (2 December 2026), [Minor updates to Logic Matters site](blog/minor-updates.qmd) (5 December 2026)
+Recent posts: [On the AI proof of the Riemann Hypothesis](blog/green-on-riemann.qmd) (2 December 2026), [Minor updates to Logic Matters site](blog/minor-updates.qmd) (5 December 2026), [Learning from Weyl, Chs 1–3](blog/weyl.qmd) (11 December 2026)

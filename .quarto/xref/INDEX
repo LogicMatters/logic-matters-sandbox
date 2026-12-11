@@ -667,5 +667,8 @@
   },
   "archive/pages/philodemus.qmd": {
     "philodemus.html": "dcaa8533"
+  },
+  "blog/weyl.qmd": {
+    "weyl.html": "9e0e5040"
   }
 }
