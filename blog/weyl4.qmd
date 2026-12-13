@@ -1,0 +1,13 @@
+---
+title: "Learning from Weyl, Ch. 4"
+date: "2026-12-11"
+description: "Discusses Janet Folina's contribution to *Pillars of Enduring Strength: Learning from Hermann Weyl*."
+---
+
+I found Ch. 4, "Weyl on Generality, Circularity and the Foundations of Mathematics", by Janet Folina, too hand-waving for comfort. "Impredicative definitions are inherently circular, at least to some extent." (p. 51) -- really? Ramsey's tallest man in the room? "In a sense, all valid proofs are logically circular." (p. 53) -- oh really? "Poincaré and Weyl agree on the intuition of pure number." (p. 57) -- what on earth is that? And so it goes.
+
+Folina's key theme is that Weyl's position is primarily motivated by epistemological considerations. But it remains unclear to me exactly what this comes to, and in particular how far Folina thinks that Weyl himself is essentially committed to more or less Kantian ideas about intuition.
+
+Even if we want to have little truck with Kantian notions of intuition, other themes that Folina rightly highlights can remain in play -- in particular Weyl's idea that, as he puts it, "the idea of iteration, i.e., of the sequence of the natural numbers, is an ultimate foundation of mathematical thought" (quoted p. 61), which can't be grounded in anything more basic (such as a set-theoretic construction) that can be independently grasped. This idea is quite separable from more Kantian ideas, and is very arguably correct. But Folina doesn't clearly do the necessary disentangling work here.
+
+Folina also has a substantial section about Bernays, and suggests that his writings from about the same time throw light on Weyl's position. Much as I admire Bernays, I found this assimilation somewhat unconvincing.

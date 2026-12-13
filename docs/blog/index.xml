@@ -12,6 +12,25 @@
 <generator>quarto-1.9.37</generator>
 <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
+  <title>Learning from Weyl, Ch. 4</title>
+  <link>https://logicmatters.net/blog/weyl4.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>I found Ch. 4, “Weyl on Generality, Circularity and the Foundations of Mathematics”, by Janet Folina, too hand-waving for comfort. “Impredicative definitions are inherently circular, at least to some extent.” (p.&nbsp;51) – really? Ramsey’s tallest man in the room? “In a sense, all valid proofs are logically circular.” (p.&nbsp;53) – oh really? “Poincaré and Weyl agree on the intuition of pure number.” (p.&nbsp;57) – what on earth is that? And so it goes.</p>
+<p>Folina’s key theme is that Weyl’s position is primarily motivated by epistemological considerations. But it remains unclear to me exactly what this comes to, and in particular how far Folina thinks that Weyl himself is essentially committed to more or less Kantian ideas about intuition.</p>
+<p>Even if we want to have little truck with Kantian notions of intuition, other themes that Folina rightly highlights can remain in play – in particular Weyl’s idea that, as he puts it, “the idea of iteration, i.e., of the sequence of the natural numbers, is an ultimate foundation of mathematical thought” (quoted p.&nbsp;61), which can’t be grounded in anything more basic (such as a set-theoretic construction) that can be independently grasped. This idea is quite separable from more Kantian ideas, and is very arguably correct. But Folina doesn’t clearly do the necessary disentangling work here.</p>
+<p>Folina also has a substantial section about Bernays, and suggests that his writings from about the same time throw light on Weyl’s position. Much as I admire Bernays, I found this assimilation somewhat unconvincing.</p>
+
+
+
+ ]]></description>
+  <guid>https://logicmatters.net/blog/weyl4.html</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Learning from Weyl, Chs 1–3</title>
   <link>https://logicmatters.net/blog/weyl.html</link>
   <description><![CDATA[ 
@@ -442,27 +461,6 @@ ennui</p>
  ]]></description>
   <guid>https://logicmatters.net/blog/desandre.html</guid>
   <pubDate>Fri, 03 Jul 2026 23:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Postcard from Ljubljana</title>
-  <link>https://logicmatters.net/blog/postcard-fron-ljubljana.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><img src="https://logicmatters.net/images/Ljubljana2.jpg" class="img-fluid"></p>
-<p>Back from six days in Ljubljana. Very hot – too hot to want to pause long to take carefully composed photos! So this is just a quick glipse of the long riverside walk that runs through the centre of the city.</p>
-<p>We were there mostly to hang out with the Digital Nomad Daughter, and the heat restricted the amount of exploration we felt like doing. But from what we saw, Ljubljana seems a delightful place, a very liveable city with a markedly relaxed feel (perhaps not unconnected with the fact that Slovenia has not enouraged the kind of mass tourism which spoils so many cities). By the cathedral, a stunning market with large stall after large stall with a wonderful range of produce, with some days small stalls too where locals bring in what they have grown and made (a table of berries and jams here, a table of honey there). Along the river, well-frequented café after café, with such friendly welcomes at least in the ones we tried. Cyclists everywhere, but few cars in the centre.</p>
-<p>A paradigm of a very pleasing inner city environment, with the river and green spaces and lots of trees, without any sense of being a museum piece – some of the modern buildings scattered around are, shall we say, not so successful, but the patchwork gives a sense of life. We would very much like to return in spring, DV.</p>
-<p>Another glimpse, walking down to the river. And note the beautiful paving again! – sigh, such a shaming contrast to the visual mess of central Cambridge …</p>
-<p><img src="https://logicmatters.net/images/Ljubljana3.jpg" class="img-fluid"></p>
-
-
-
- ]]></description>
-  <guid>https://logicmatters.net/blog/postcard-fron-ljubljana.html</guid>
-  <pubDate>Sun, 21 Jun 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
