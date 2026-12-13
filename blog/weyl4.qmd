@@ -1,6 +1,6 @@
 ---
 title: "Learning from Weyl, Ch. 4"
-date: "2026-12-11"
+date: "2026-12-13"
 description: "Discusses Janet Folina's contribution to *Pillars of Enduring Strength: Learning from Hermann Weyl*."
 ---
 
