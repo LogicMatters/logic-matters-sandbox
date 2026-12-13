@@ -1,6 +1,7 @@
 ---
 title: "Learning from Weyl, Chs 1–3"
 date: "2026-12-11"
+description: "Discusses opening chapters of the collection of papers *Pillars of Enduring Strength: Learning from Hermann Weyl* (OUP, 2026)." 
 ---
 
 As I previously announced, there is a newly published collection of papers edited by Laura Crosilla, Øystein Linnebo and Michael Rathjen, under the title *Pillars of Enduring Strength: Learning from Hermann Weyl* (OUP, 2026). I plan to look at the book's seventeen chapters in turn.
@@ -17,4 +18,6 @@ Weyl was, as Ferreirós nicely puts it, "no lone wolf": in particular, the Frenc
 
 So note: the worry expressed here isn't just that Cantor/Zermelo set theory goes beyond what we need for ordinary mathematical purposes; this isn't just an epistemic claim that we haven't good reason to accept full-blown standard set theory. The claim is that, on reflection, it doesn't really make good sense. Weyl seems to concur, writing in *Das Kontinuum*, again as quoted by Ferreirós, "The notion that an infinite set is an 'aggregate' brought together by infinitely many acts of selection ... is nonsensical".
 
-This context-setting is very clearly done, and Ferreirós says rather more to elaborate on Weyl's negative position. But, to be frank, details apart, little will be news to most readers who have already encountered Weyl's predicativism. We will have to wait for later papers to get explorations and assessments of Weyl's positive claims.
+---
+
+Ferreirós does say rather more to elaborate Weyl's negative position about Cantor/Zermelo set theory, requiring any admitted infinite set to be definable (i.e. its element must share some definable property). This is very clearly done. But, to be frank, details apart, it is likely that little here will be important news to most readers who have already encountered the elements of Weyl's predicativism. And we will have to wait for later papers in the collection to get explorations and assessments of Weyl's positive claims.
