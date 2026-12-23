@@ -10,7 +10,26 @@
 <atom:link href="https://logicmatters.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Logic, philosophy of mathematics, and related topics.</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Sing a glad song …</title>
+  <link>https://logicmatters.net/blog/xmas26.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://logicmatters.net/images/piero-angels.jpg" alt="Singing angels, from a nativity by Piero della Francesca"></p>
+<p>Sing a glad song along with Piero’s angels. I’m home for Christmas after some ten weeks in hospital with infective endocarditis.</p>
+<p>And it is strange indeed how <em>very</em> quickly that long period has come to seem an unreal dream – though there will be a significant amount of hospital monitoring in the new year as the home antibiotics regime continues. I am, thankfully, feeling pretty well.</p>
+<p>So we will be enjoying a Christmas of quiet domesticity. And I hope that you too have a peaceful and happy holiday time.</p>
+
+
+
+ ]]></description>
+  <guid>https://logicmatters.net/blog/xmas26.html</guid>
+  <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Three poets</title>
   <link>https://logicmatters.net/blog/three-poets.html</link>
@@ -448,26 +467,6 @@ ennui</p>
  ]]></description>
   <guid>https://logicmatters.net/blog/need-BML-plan.html</guid>
   <pubDate>Tue, 04 Aug 2026 23:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Set-theoretic troubles</title>
-  <link>https://logicmatters.net/blog/set-theoretic.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>There have been considerable distractions …</p>
-<p>So I have had less time and inclination for logical matters in the last couple of weeks. And much less patience too. I did, for example, look at a recent Cambridge Elements on logic; but it struck me as really very badly written. I also, for example, found myself struggling though a couple of recent papers by an author I have admired; again, this ex-editor of <em>Analysis</em> would never have let them pass in their current state. No names, no pack drill: but rather depressing, actually.</p>
-<p>But mainly, when I have been in a logical mood, I have been re-reading Luca Incurvati’s excellent <em>Conceptions of Set and the Foundations of Mathematics</em> (CUP, 2020). I did have it in mind to rework some old blog posts on Luca’s book. But the more I re-read those posts, and the more I re-read some of the rich surrounding literature, the more embarrassingly thin (and occasionally misguided) my efforts seemed. Also rather depressing, in a different way! So I will abandon that plan and just repeat the Study Guide’s warm recommendation for Luca’s book.</p>
-<p>Let me also recommend again a set-theoretic trilogy that I have just re-read. This is perhaps the most important recent work on the idea of the cumulative hierarchy of sets, <a href="https://arxiv.org/pdf/2103.06715">Tim Button’s tour de force on what he calls Level Theory</a> (bringing, it seems, to their ideal form set theories due to Scott, Montague, Derrick, and Potter – the first paper, Level Theory Part I, is key). I have been trying to write some introductory notes on this, to make the pivotal concepts Tim defines (potentiation, history, level etc.) strike us as even more compellingly natural: but this is proving a bit more troublesome than I hoped – reflecting on me, rather than Tim’s achievement, I am sure.</p>
-<p>… Must do better if I can, when I feel less distracted!</p>
-
-
-
- ]]></description>
-  <guid>https://logicmatters.net/blog/set-theoretic.html</guid>
-  <pubDate>Wed, 15 Jul 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
