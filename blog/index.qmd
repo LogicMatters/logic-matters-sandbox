@@ -6,7 +6,7 @@ format:
     include-after-body:
       - ../_site-nav.html
 listing:
-  contents: "."      # Tells Quarto where to look for the posts
+  contents: "20*/*.qmd"   # Posts live in year folders: 2026/, 2027/, ...
   sort: "date desc"  # Replicates the reverse chronological order
   type: default      # Gives you that classic stream-of-posts look
   max-description-length: 600  # Increases the text snippet length

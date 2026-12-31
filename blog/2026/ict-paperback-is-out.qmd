@@ -1,0 +1,25 @@
+---
+title: "ICT paperback is out!"
+date: "2026-05-18"
+aliases:
+  - /blog/ict-paperback-is-out.html
+---
+
+
+<img src="../../books/book-covers/SmithICT.jpg" style="float: left; width: 200px; margin-right: 20px; margin-bottom: 10px;">
+
+
+<p>The revised/corrected third edition of <em>Introducing Category Theory</em> is now available as a paperback. To keep the cost minimal, this is again via print-on-demand from <a href="https://www.amazon.com/Introducing-Category-Theory-Peter-Smith/dp/1068346728/">Amazon US</a>, <a href="https://www.amazon.co.uk/Introducing-Category-Theory-Peter-Smith/dp/1068346728/">Amazon UK</a>, and of course other Amazons too, with ISBN 1068346728.</p>
+
+
+
+<p>There are many corrections of typos, and quite a few minor expositional improvements. Is it worth getting the new paperback if you already have the January printing of the third edition? Well why not? It is only the cost of three cappuccinos ... And, for many of us, a physical book is so much easier to work with than a very long PDF. Treat yourself!</p>
+
+
+
+<p>A hardback for libraries (and for Amazon refuseniks) should become available on June 1st: more details to follow. </p>
+
+
+
+<p></p>
+

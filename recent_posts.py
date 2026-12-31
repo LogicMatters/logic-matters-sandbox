@@ -7,10 +7,17 @@ from datetime import datetime
 blog_dir = "blog"
 posts = []
 
-for fname in os.listdir(blog_dir):
-    if not fname.endswith(".qmd") or fname == "index.qmd":
+# Posts live in year folders: blog/2026/*.qmd, blog/2027/*.qmd, ...
+post_files = []
+for year in sorted(os.listdir(blog_dir)):
+    year_dir = os.path.join(blog_dir, year)
+    if not os.path.isdir(year_dir):
         continue
+    for fname in os.listdir(year_dir):
+        if fname.endswith(".qmd"):
+            post_files.append(os.path.join(year, fname))
 
+for fname in post_files:
     with open(os.path.join(blog_dir, fname), encoding="utf-8") as f:
         content = f.read()
 
@@ -37,7 +44,7 @@ for fname in os.listdir(blog_dir):
         posts.append({
             "title": title_m.group(1).strip().strip("'\""),
             "date": date_m.group(1),
-            "slug": fname[:-4],
+            "slug": fname[:-4],  # e.g. 2026/weyl4
         })
 
 posts.sort(key=lambda p: p["date"], reverse=True)

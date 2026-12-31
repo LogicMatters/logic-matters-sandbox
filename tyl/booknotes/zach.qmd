@@ -4,7 +4,7 @@ title: "Open Logic Text (on FOL)"
 
 ### Introduction
 
-<img src="../images/Zach.jpg" style="float: left; width: 240px; margin-right: 20px; margin-bottom: 10px;">
+<img src="covers/Zach.jpg" style="float: left; width: 240px; margin-right: 20px; margin-bottom: 10px;">
 
 [The Open Logic Project](https://openlogicproject.org) offers an "open-source, modular, collaboratively authored collection of teaching materials for formal (meta)logic and formal methods, starting at an intermediate level (i.e., after an introductory formal logic course). It is aimed at a non-mathematical audience (in particular, students of philosophy and computer science), but is completely rigorous."
 

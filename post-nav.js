@@ -1,6 +1,6 @@
 (function () {
   var path = window.location.pathname;
-  if (!path.match(/\/blog\/[^/]+\.html$/)) return;
+  if (!path.match(/\/blog\/\d{4}\/[^/]+\.html$/)) return;
 
   fetch('/listings.json')
     .then(function (r) { return r.json(); })

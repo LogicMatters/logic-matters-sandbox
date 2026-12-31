@@ -1,0 +1,52 @@
+---
+title: "Three books, no toast"
+date: "2026-04-10"
+description: "Very short, and unfriendly, booknotes on Robert André's <em>Set Theory: An Introduction to Axiomatic Reasoning</em>, on <em>Set Theory And Foundations Of Mathematics: An Introduction to Mathematical Logic. Volume I: Set Theory</em> by Cenzer et al., and on Davide Rizza’s <em>Model Theory: The Algebraic Basics</em>. Take away message? Don't bother."
+aliases:
+  - /blog/no-toast.html
+---
+
+
+
+<img src="images/Andre.jpg" style="float: left; width: 200px; margin-right: 20px; margin-bottom: 10px;">
+
+
+<p>With my mind partly on revising the Study Guide, I have been browsing through three relatively recently published logic books. None of them impress as candidates for self-study. I will be brief (unfairly? life is short ...).</p>
+
+
+
+<p>Robert André's <em>Set Theory: An Introduction to Axiomatic Reasoning</em> was published at an outrageous price by CRC Press in 2025. The world is not short of attractively written, reader-friendly, introductions to set theory. But this effort seems clumsily written, and decidedly tedious. A pointless addition that we can ignore.</p>
+
+
+<img src="images/Cenzer.jpg" style="float: right; width: 200px; margin-left: 20px; margin-bottom: 10px;">
+
+
+
+<p>Also on set theory, we have a revised edition of <em>Set Theory And Foundations Of Mathematics: An Introduction to Mathematical Logic. Volume I: Set Theory</em> by Douglas Cenzer, Chris Porter and Jindra Zapletal (World Scientific, 2025). This short book (some 180 pages) is a pretty brusque review of some basics of set theory in fairly compressed style. It could perhaps make for useful material to consolidate understanding, but surely it is not for most beginners.</p>
+
+
+
+<img src="images/Rizza.jpg" style="float: left; width: 200px; margin-right: 20px; margin-bottom: 10px;">
+
+
+
+<p>The third book is Davide Rizza’s <em>Model Theory: The Algebraic Basics</em> (Springer, 2025). It aims to be particularly accessible. “This book offers a gentle introduction to model theory that stresses basic applications to algebra. Although the book might be used by any mathematically minded reader as a ﬁrst point of contact with this area of mathematical logic, its main motivation is to provide philosophers with an entry point into model theory.” But I find it very difficult indeed to believe that a philosopher without some significant background in modern algebra is going to cope, what with Noetherian rings by p. 73, and all that. And the book is uninvitingly written -- Rizza isn’t a mathematician and it shows. If I can’t happily push through a chapter with ready understanding and enjoyment, then certainly the intended reader will struggle.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+
+
+
+<p>Yes, writing is, or should be, hard work, so that reading isn’t. I have been two days on a couple of Gödelian paragraphs, trying to get the balance and rhythm of some easy exposition right, with words and word order, the relations between the sentences, what precedes them and what is to come, all needing to be shaped into careful patterns, </p>
+
+
+
+<blockquote class="wp-block-quote">
+<p>And time yet for a hundred indecisions, <br>And for a hundred visions and revisions <br>Before the taking of a toast and tea.</p>
+</blockquote>
+
+
+
+<p>(to quote Eliot). There is little sign of real writerly care, of vision and revisions, in those three books: the reader gets dry rusks rather than toast and tea.</p>
+
